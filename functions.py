@@ -6,7 +6,7 @@ import pandas as pd
 USERS_FILE = "users.csv"
 RECORDS_FILE = "tax_records.csv"
 
-# Tax rules for YA 2026
+# Tax rules for Year of Assessment 2026
 YEAR_OF_ASSESSMENT = 2026
 REBATE_AMOUNT = 400.00
 REBATE_LIMIT = 35000.00
